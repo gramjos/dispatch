@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Directory View Mockup</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        
+        /* Navigation Buttons */
+        .nav-header { display: flex; justify-content: space-around; margin-bottom: 20px; }
+        .btn { 
+            border: 2px solid #333; 
+            padding: 10px 40px; 
+            border-radius: 12px; 
+            text-decoration: none; 
+            color: black; 
+            font-weight: bold;
+            background: white;
+        }
+
+        /* Breadcrumbs */
+        .breadcrumbs { 
+            border: 2px solid #333; 
+            padding: 10px; 
+            border-radius: 8px; 
+            margin-bottom: 20px; 
+            text-align: center; 
+            background: white;
+        }
+
+        /* Split View (Files vs Directories) */
+        .split-container { display: flex; gap: 20px; margin-bottom: 20px; }
+        .list-panel { 
+            flex: 1; 
+            border: 2px solid #333; 
+            padding: 20px; 
+            border-radius: 20px; 
+            min-height: 100px;
+            background: white;
+        }
+        .list-panel h3 { margin-top: 0; text-align: center; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+        .list-panel ul { list-style: none; padding: 0; }
+        .list-panel li { margin: 5px 0; text-align: center; }
+
+        /* README Content */
+        .readme-container { 
+            border: 2px solid #333; 
+            padding: 30px; 
+            border-radius: 20px; 
+            min-height: 150px;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav-header">
+        <a href="#" class="btn">Home</a>
+        <a href="#" class="btn">About</a>
+        <a href="#" class="btn">Notes</a>
+    </div>
+
+    <div class="breadcrumbs">
+
+    </div>
+
+    <div class="split-container">
+        <div class="list-panel">
+            <h3>Files list</h3>
+            <ul>
+                <li><a href="#"></a></li>
+                <li><a href="#"></a></li>
+            </ul>
+        </div>
+        <div class="list-panel">
+            <h3>Directory list</h3>
+            <ul>
+                <li><a href="#"></a></li>
+                <li><a href="#"></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="readme-container">
+
+    </div>
+
+</body>
+</html>
